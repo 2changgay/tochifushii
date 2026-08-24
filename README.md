@@ -10,15 +10,6 @@
 <p align="right">
   <img src="https://github.com/user-attachments/assets/77597ba0-f007-4014-a600-d0fe4a15487e"width="900" alt="Logo" />
 </p>
-
-<p align="center">
-  <a href="[ata](https://laaaavie.atabook.org/)" style="display: inline-block; margin-right: 20px;">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=904e7b&width=90&lines=atabook&duration=1" alt="ata" />
-  </a>
-  <a href="[main](https://github.com/LAVIEDOTOK)" style="display: inline-block;">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=904e7b&width=110&lines=strawpage&duration=1" alt="main" />
-  </a>
-</p>
   
 <picture>
   <source media="(prefers-color-scheme: dark)"srcset="img width="1000"https://github.com/user-attachments/assets/86103edc-edb3-40f9-ae99-ca97d0e62f16" />
