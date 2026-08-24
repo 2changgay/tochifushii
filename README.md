@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/fushiii-1%2C824%2C014-904e7b?style=flat" alt="Fushiii Badge" />
 </p>
 
-<p align="right">
+<p align="center">
   <img src="https://github.com/user-attachments/assets/77597ba0-f007-4014-a600-d0fe4a15487e"width="800" alt="Logo" />
 </p>
   
